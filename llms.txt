@@ -1,0 +1,34 @@
+# Base & Away
+
+> Independent travel guides covering Mallorca, Dubai and rugby away weekends, published by Pepe Burton. Honest local notes with disclosed GetYourGuide affiliate links.
+
+Base & Away is written by Glen, who lives between Palma de Mallorca and Dubai and travels around Europe to watch rugby. The guides cover what is worth your time, what to skip and what to book ahead. Some links are affiliate links to GetYourGuide: if you book through them the site earns a commission at no extra cost to you. The site is independent and not affiliated with GetYourGuide, Six Nations Rugby or World Rugby. The guides are written in English (UK).
+
+- Home: https://blueg8.github.io/base-and-away/
+
+## Mallorca guides
+
+- [Boat Trips from Palma: How to Pick the Right One](https://blueg8.github.io/base-and-away/mallorca-boat-trips/): Catamaran, sunset sail, glass-bottom boat or a private charter? A Palma resident's guide to choosing a boat trip on the Bay of Palma, with the questions to ask before you book.
+- [Mallorca in Winter and on Rainy Days: What Actually Works](https://blueg8.github.io/base-and-away/mallorca-rainy-day/): Mallorca outside the beach season: caves, museums, wine, markets and mountain villages. A resident's list of things that are still good from November to March or when it rains.
+- [Mallorca Without a Car: The Best Day Trips from Palma](https://blueg8.github.io/base-and-away/mallorca-without-a-car/): No car, no problem. The day trips from Palma that are easy with a pickup tour or public transport: Sóller, Valldemossa, Formentor, the Caves of Drach and more.
+- [Palma in One Day from the Cruise Port: A Local's Plan](https://blueg8.github.io/base-and-away/palma-cruise-day/): How to spend a cruise stop in Palma de Mallorca: getting from the terminal into town, a realistic 6-hour walking plan, and when a booked excursion beats doing it yourself.
+- [Palma to Sóller by Vintage Train: The Day Trip, Planned](https://blueg8.github.io/base-and-away/soller-train-day-trip/): How the Palma–Sóller wooden train and Port de Sóller tram work, whether to go on your own or on a tour, and how to build a full day around it.
+
+## Dubai guides
+
+- [Dubai Desert Safari: Morning, Evening or Overnight? How to Choose](https://blueg8.github.io/base-and-away/dubai-desert-safari/): There are hundreds of Dubai desert safaris and most look identical. Here is what actually differs: timing, group size, dune driving, the camp, and the questions to ask before you book.
+- [Dubai in 3 Days: A First-Timer's Plan from Someone Who Lives There](https://blueg8.github.io/base-and-away/dubai-first-3-days/): A three-day first visit to Dubai: Old Dubai and the creek, Downtown and the Burj Khalifa, the desert, and an optional day trip to Abu Dhabi. With what to book ahead.
+- [Dubai Layover: What You Can Really Do in 6, 8 or 12 Hours](https://blueg8.github.io/base-and-away/dubai-layover/): Is it worth leaving the airport on a Dubai layover? A resident's honest timings for 6, 8 and 12-hour stopovers, the visa question, and when a private layover tour makes sense.
+
+## Rugby away weekend guides
+
+- [Rugby in Australia, October–November 2027: A Host-City Travel Guide](https://blueg8.github.io/base-and-away/australia-2027-host-cities/): Seven Australian cities host the 2027 men's rugby tournament. Which teams play where, how far apart the cities are, and the one thing to book in each.
+- [Cardiff Rugby Weekend 2027: Match Day and the Day After](https://blueg8.github.io/base-and-away/cardiff-match-weekend/): Wales host Ireland and England in Cardiff in 2027. A city-centre stadium, castles on every side and the Welsh valleys within an hour: how to plan the weekend.
+- [Rome Rugby Weekend 2027: Italy's Home Games and How to Plan Them](https://blueg8.github.io/base-and-away/rome-match-weekend/): Italy play three home Six Nations games at the Stadio Olimpico in 2027. How to get to the stadium, and a three-day Rome plan built around a mid-afternoon kick-off.
+- [Six Nations 2027 Match Weekends: Fixtures by City and What to Book](https://blueg8.github.io/base-and-away/six-nations-2027-weekends/): Every 2027 Six Nations fixture grouped by host city (Dublin, Edinburgh, Paris, Rome, London, Cardiff), with how to get to each stadium and what to do with the rest of the weekend.
+
+## About and site information
+
+- [About Base & Away](https://blueg8.github.io/base-and-away/about/): Who writes Base & Away and how the guides are made.
+- [Affiliate Disclosure](https://blueg8.github.io/base-and-away/disclosure/): How Base & Away earns money from affiliate links.
+- [Sitemap](https://blueg8.github.io/base-and-away/sitemap.xml): list of all indexable pages on the site.
