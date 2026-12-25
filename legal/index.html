@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Legal Notice / Impressum / Aviso legal</title>
   <meta name="description" content="Site operator details.">
+  
   <link rel="canonical" href="https://blueg8.github.io/base-and-away/legal/">
   <meta name="robots" content="noindex">
   <meta property="og:title" content="Legal Notice / Impressum / Aviso legal">
@@ -177,5 +178,21 @@
       }
     })();
   </script>
+<!-- PB-CLICK-BEACON START -->
+<script>
+(function(){var S="base_and_away",E="https://pepeburton-leads.gcgrok.workers.dev/api/e";
+var M={"clearstackkits.pages.dev":"clearstackkits","signalaudit.pages.dev":"signalaudit","registrybrief.pages.dev":"registrybrief","eustackindex.pages.dev":"eustackindex","regpulse-7g6.pages.dev":"regpulse","gridline-ops.pages.dev":"gridlineops","gridline-vat-validator.pages.dev":"vatvalidator","gridline-castbrief.pages.dev":"castbrief","guardrailjobs.pages.dev":"guardrailjobs","grantledger-diz.pages.dev":"grantledger","bidbeacon-dsw.pages.dev":"bidbeacon","rivallens.pages.dev":"rivallens","storesentry-crt.pages.dev":"storesentry","lezguide.com":"lezguide","schengen-rules-calc.pages.dev":"schengencalc","clearswitch-calc.pages.dev":"clearswitch","unclesamrugby.com":"unclesamrugby","blueg8.github.io":"base_and_away"};
+var A=/(^|\\.)(getyourguide\\.[a-z.]+|awin1\\.com|booking\\.com|discovercars\\.com|wise\\.com|safetywing\\.com|airalo\\.com)$/;
+document.addEventListener("click",function(e){try{var t=e.target,a=t.closest&&t.closest("a[href]"),y,g;
+if(!a){var b=t.closest&&t.closest(".js-open-checkout");if(!b)return;y="checkout";g=(b.getAttribute("data-pack-id")||"checkout").toLowerCase().replace(/[^a-z0-9._-]/g,"-").slice(0,40);}
+else{var u=new URL(a.href,location.href),h=u.hostname.toLowerCase().replace(/^www\\./,"");
+if(h==="buy.stripe.com"||/(^|\\.)gumroad\\.com$/.test(h)){y="checkout";g=h==="buy.stripe.com"?"stripe":"gumroad";}
+else if(A.test(h)){y="affiliate";g=h.slice(0,40);}
+else if(u.searchParams.get("utm_medium")==="crosspromo"&&M[h]){y="crosspromo";g=M[h];}else return;}
+var p={site:S,type:y,target:g},s=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase();
+if(/^[a-z0-9._-]{1,40}$/.test(s))p.utm_source=s;
+if(navigator.sendBeacon)navigator.sendBeacon(E,new Blob([JSON.stringify(p)],{type:"text/plain"}));}catch(x){}},true);})();
+</script>
+<!-- PB-CLICK-BEACON END -->
 </body>
 </html>

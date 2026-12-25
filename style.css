@@ -1231,3 +1231,66 @@
     padding: 16px;
   }
 }
+
+    /* More Travel Planners (homepage cross-promo block) */
+    .chapter-planners .chapter-inner {
+      padding-bottom: 64px;
+    }
+
+    .chapter-planners .chapter-header {
+      min-height: 0;
+      padding-bottom: 36px;
+    }
+
+    .planner-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--gutter);
+      row-gap: 28px;
+    }
+
+    .planner-link {
+      font-family: var(--font-mono);
+      font-size: 24px;
+      line-height: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-block;
+      position: relative;
+    }
+
+    .planner-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 2px;
+      background-color: var(--orange);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .planner-link:hover::after,
+    .planner-link:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    .planner-desc {
+      margin: 8px 0 0;
+      font-family: var(--font-mono);
+      font-size: 15px;
+      line-height: 21px;
+      color: var(--ink);
+      max-width: 460px;
+    }
+
+    @media (max-width: 720px) {
+      .planner-list {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
