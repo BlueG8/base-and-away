@@ -1,8 +1,8 @@
 # Base & Away
 
-> Independent travel guides covering Mallorca, Dubai and rugby away weekends, published by Pepe Burton. Honest local notes with disclosed GetYourGuide affiliate links.
+> Independent travel guides covering Mallorca, Dubai and rugby away weekends, published by Pepe Burton. Honest local notes with disclosed GetYourGuide and Direct Ferries affiliate links.
 
-Base & Away is written by Glen, who lives between Palma de Mallorca and Dubai and travels around Europe to watch rugby. The guides cover what is worth your time, what to skip and what to book ahead. Some links are affiliate links to GetYourGuide: if you book through them the site earns a commission at no extra cost to you. The site is independent and not affiliated with GetYourGuide, Six Nations Rugby or World Rugby. The guides are written in English (UK).
+Base & Away is written by Glen, who lives between Palma de Mallorca and Dubai and travels around Europe to watch rugby. The guides cover what is worth your time, what to skip and what to book ahead. Some links are affiliate links to GetYourGuide and Direct Ferries: if you book through them the site earns a commission at no extra cost to you. The site is independent and not affiliated with GetYourGuide, Direct Ferries, Six Nations Rugby or World Rugby. The guides are written in English (UK).
 
 - Home: https://blueg8.github.io/base-and-away/
 
