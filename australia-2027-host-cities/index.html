@@ -12,6 +12,12 @@
   <meta property="og:description" content="Seven Australian cities host the 2027 men&#x27;s rugby tournament. Which teams play where, how far apart the cities are, and the one thing to book in each.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://blueg8.github.io/base-and-away/australia-2027-host-cities/">
+  <meta property="og:image" content="https://blueg8.github.io/base-and-away/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Base &amp; Away: honest travel guides to Mallorca, Dubai and rugby away weekends">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://blueg8.github.io/base-and-away/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Kalam:wght@700&display=swap" rel="stylesheet">
@@ -212,11 +218,11 @@
 <script>
 (function(){var S="base_and_away",E="https://pepeburton-leads.gcgrok.workers.dev/api/e";
 var M={"clearstackkits.pages.dev":"clearstackkits","signalaudit.pages.dev":"signalaudit","registrybrief.pages.dev":"registrybrief","eustackindex.pages.dev":"eustackindex","regpulse-7g6.pages.dev":"regpulse","gridline-ops.pages.dev":"gridlineops","gridline-vat-validator.pages.dev":"vatvalidator","gridline-castbrief.pages.dev":"castbrief","guardrailjobs.pages.dev":"guardrailjobs","grantledger-diz.pages.dev":"grantledger","bidbeacon-dsw.pages.dev":"bidbeacon","rivallens.pages.dev":"rivallens","storesentry-crt.pages.dev":"storesentry","lezguide.com":"lezguide","schengen-rules-calc.pages.dev":"schengencalc","clearswitch-calc.pages.dev":"clearswitch","unclesamrugby.com":"unclesamrugby","blueg8.github.io":"base_and_away"};
-var A=/(^|\\.)(getyourguide\\.[a-z.]+|awin1\\.com|booking\\.com|discovercars\\.com|wise\\.com|safetywing\\.com|airalo\\.com)$/;
+var A=/(^|\.)(getyourguide\.[a-z.]+|directferries\.com|awin1\.com|booking\.com|discovercars\.com|wise\.com|safetywing\.com|airalo\.com)$/;
 document.addEventListener("click",function(e){try{var t=e.target,a=t.closest&&t.closest("a[href]"),y,g;
 if(!a){var b=t.closest&&t.closest(".js-open-checkout");if(!b)return;y="checkout";g=(b.getAttribute("data-pack-id")||"checkout").toLowerCase().replace(/[^a-z0-9._-]/g,"-").slice(0,40);}
-else{var u=new URL(a.href,location.href),h=u.hostname.toLowerCase().replace(/^www\\./,"");
-if(h==="buy.stripe.com"||/(^|\\.)gumroad\\.com$/.test(h)){y="checkout";g=h==="buy.stripe.com"?"stripe":"gumroad";}
+else{var u=new URL(a.href,location.href),h=u.hostname.toLowerCase().replace(/^www\./,"");
+if(h==="buy.stripe.com"||/(^|\.)gumroad\.com$/.test(h)){y="checkout";g=h==="buy.stripe.com"?"stripe":"gumroad";}
 else if(A.test(h)){y="affiliate";g=h.slice(0,40);}
 else if(u.searchParams.get("utm_medium")==="crosspromo"&&M[h]){y="crosspromo";g=M[h];}else return;}
 var p={site:S,type:y,target:g},s=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase();

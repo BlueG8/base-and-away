@@ -8,7 +8,10 @@ Base & Away is written by Glen, who lives between Palma de Mallorca and Dubai an
 
 ## Mallorca guides
 
+- [Barcelona to Mallorca by Ferry: Night or Fast Ferry?](https://blueg8.github.io/base-and-away/barcelona-to-mallorca-ferry/): How the Barcelona to Palma ferry works: night ferry or fast ferry, which terminal you leave from, where you arrive, and what to book once you land.
 - [Boat Trips from Palma: How to Pick the Right One](https://blueg8.github.io/base-and-away/mallorca-boat-trips/): Catamaran, sunset sail, glass-bottom boat or a private charter? A Palma resident's guide to choosing a boat trip on the Bay of Palma, with the questions to ask before you book.
+- [Mallorca in Spring: What to Book Ahead](https://blueg8.github.io/base-and-away/mallorca-in-spring/): Planning Mallorca in spring? What is worth booking ahead between February and May: the Sóller train, day trips with pickup, wine tours and ferries.
+- [Ibiza and Menorca from Mallorca: Island Hops by Ferry](https://blueg8.github.io/base-and-away/mallorca-island-hops/): Can you visit Ibiza or Menorca from Mallorca by ferry? Which ports the ferries use, how the crossings work, and whether a day hop or an overnight is better.
 - [Mallorca in Winter and on Rainy Days: What Actually Works](https://blueg8.github.io/base-and-away/mallorca-rainy-day/): Mallorca outside the beach season: caves, museums, wine, markets and mountain villages. A resident's list of things that are still good from November to March or when it rains.
 - [Mallorca Without a Car: The Best Day Trips from Palma](https://blueg8.github.io/base-and-away/mallorca-without-a-car/): No car, no problem. The day trips from Palma that are easy with a pickup tour or public transport: Sóller, Valldemossa, Formentor, the Caves of Drach and more.
 - [Palma in One Day from the Cruise Port: A Local's Plan](https://blueg8.github.io/base-and-away/palma-cruise-day/): How to spend a cruise stop in Palma de Mallorca: getting from the terminal into town, a realistic 6-hour walking plan, and when a booked excursion beats doing it yourself.
@@ -24,7 +27,9 @@ Base & Away is written by Glen, who lives between Palma de Mallorca and Dubai an
 
 - [Rugby in Australia, October–November 2027: A Host-City Travel Guide](https://blueg8.github.io/base-and-away/australia-2027-host-cities/): Seven Australian cities host the 2027 men's rugby tournament. Which teams play where, how far apart the cities are, and the one thing to book in each.
 - [Cardiff Rugby Weekend 2027: Match Day and the Day After](https://blueg8.github.io/base-and-away/cardiff-match-weekend/): Wales host Ireland and England in Cardiff in 2027. A city-centre stadium, castles on every side and the Welsh valleys within an hour: how to plan the weekend.
+- [Dublin to Cardiff for the Six Nations by Ferry and Train](https://blueg8.github.io/base-and-away/dublin-to-cardiff-six-nations/): How to get from Dublin to Cardiff for a Six Nations weekend by ferry and train: the Dublin to Holyhead sailing, the station by the terminal, and planning tips.
 - [Rome Rugby Weekend 2027: Italy's Home Games and How to Plan Them](https://blueg8.github.io/base-and-away/rome-match-weekend/): Italy play three home Six Nations games at the Stadio Olimpico in 2027. How to get to the stadium, and a three-day Rome plan built around a mid-afternoon kick-off.
+- [Rome Six Nations Weekend: Getting There from the Airport](https://blueg8.github.io/base-and-away/rome-six-nations-getting-there/): How to get into Rome for a Six Nations weekend: Fiumicino and Ciampino airports, the Leonardo Express to Termini, and getting to the Stadio Olimpico.
 - [Six Nations 2027 Match Weekends: Fixtures by City and What to Book](https://blueg8.github.io/base-and-away/six-nations-2027-weekends/): Every 2027 Six Nations fixture grouped by host city (Dublin, Edinburgh, Paris, Rome, London, Cardiff), with how to get to each stadium and what to do with the rest of the weekend.
 
 ## About and site information
