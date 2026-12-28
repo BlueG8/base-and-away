@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -23,12 +23,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Restore binary og-image.png from base64
-        run: |
-          if [ -f og-image.png.b64 ]; then
-            base64 -d og-image.png.b64 > og-image.png
-            rm og-image.png.b64
-          fi
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
@@ -40,23 +34,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-  restore-binary:
-    if: github.event_name == 'push'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Commit decoded og-image.png if the stored file is not the real PNG
-        run: |
-          if [ ! -f og-image.png.b64 ]; then exit 0; fi
-          base64 -d og-image.png.b64 > /tmp/og-image.png
-          if cmp -s /tmp/og-image.png og-image.png; then echo "already correct"; exit 0; fi
-          cp /tmp/og-image.png og-image.png
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add og-image.png
-          git commit -m "Store decoded binary og-image.png"
-          git push origin HEAD:main
